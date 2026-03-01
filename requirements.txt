@@ -1,0 +1,12 @@
+langgraph
+langchain
+langchain-groq
+langchain-huggingface
+langchain-chroma
+chromadb
+sentence-transformers
+beautifulsoup4
+langchain-community
+pypdf
+python-dotenv
+streamlit

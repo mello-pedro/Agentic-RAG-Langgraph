@@ -1,0 +1,7 @@
+.venv
+.env
+__pycache__
+*.pyc
+longterm_memory_db/
+.git
+.DS_Store

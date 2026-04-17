@@ -8,7 +8,7 @@ from graph.graph import build_graph
 
 # ── Page config ────────────────────────────────────────────────────────
 st.set_page_config(
-    page_title="Agentic RAG",
+    page_title="DAE RAG",
     page_icon="🤖",
     layout="centered",
 )
@@ -55,8 +55,8 @@ with st.sidebar:
 
 
 # ── Main area: chat ───────────────────────────────────────────────────
-st.title("🤖 Agentic RAG")
-st.caption("Ask questions about your ingested documents.")
+st.title("DAE RAG")
+st.caption("escolha o relatório da DAE com o qual você gostaria de conversar.")
 
 # Initialise message history
 if "messages" not in st.session_state:
